@@ -1,0 +1,7 @@
+name = "an-app-hash-ring"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-hash-ring.sorcora.com"
+custom_domain = true
